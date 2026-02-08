@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Still Us 🖤💙</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- FLOATING HEARTS -->
+<div class="hearts-container"></div>
+
+<!-- PULSE HEART -->
+<div id="pulseHeart">💙</div>
+
+<!-- MUSIC BUTTON -->
+<div class="text-center mt-3">
+  <button class="btn btn-outline-light" onclick="playMusic()">
+    Tap to feel the music 🎧
+  </button>
+</div>
+
+<!-- MAIN LOVE CARD -->
+<div class="container d-flex align-items-center justify-content-center min-vh-100">
+  <div class="love-card text-center">
+
+    <h2 class="title">Still Us 🖤💙</h2>
+    <p class="text-muted">Some bonds never fade</p>
+
+    <p>
+      Time changed a few things,<br>
+      but not what I feel inside.
+    </p>
+
+    <h5 class="highlight">I still believe in us.</h5>
+
+    <button class="btn btn-outline-primary mt-3" onclick="openMemories()">
+      Our Memories 📸
+    </button>
+
+    <!-- EXTRA LOVE -->
+    <div class="extra-love mt-4">
+      <h4 class="love-title">Some Things My Heart Still Says 💕</h4>
+      <div class="love-line">Some connections don’t fade, they wait.</div>
+      <div class="love-line">Even silence has feelings.</div>
+      <div class="love-line">If love is real, time won’t break it.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- OUR STORY -->
+<div class="container text-center mb-5">
+  <h3 class="section-title">Our Story ✨</h3>
+  <p>We started as strangers.</p>
+  <p>Then became comfort.</p>
+  <p>Silence came… not hate.</p>
+  <p class="highlight">Still choosing you.</p>
+</div>
+
+<div id="memoryModal" class="memory-scroll-modal">
+  <span class="close-btn" onclick="closeMemories()">✖</span>
+
+  <div class="memory-scroll">
+    <div class="memory-item"><img src="./image/1.jpeg"></div>
+    <div class="memory-item"><img src="./image/2 (2).jpeg"></div>
+    <div class="memory-item"><img src="./image/3.jpeg"></div>
+    <div class="memory-item"><img src="./image/4.jpeg"></div>
+    <div class="memory-item"><img src="./image/5.jpeg"></div>
+    <div class="memory-item"><img src="./image/6.jpeg"></div>
+  </div>
+
+  <!-- Hearts layer -->
+  <div class="hearts">
+    <span>❤</span><span>❤</span><span>❤</span>
+    <span>❤</span><span>❤</span><span>❤</span>
+    <span>❤</span><span>❤</span><span>❤</span>
+  </div>
+</div>
+
+  <!-- Heart container for animation -->
+  <div class="hearts-container" id="heartsContainer"></div>
+</div>
+
+
+<!-- UNSENT MESSAGES -->
+<div class="container text-center mt-5 mb-5">
+  <h3 class="section-title">Unsent Messages 💌</h3>
+
+  <div class="unsent" onclick="toggleUnsent(this)">
+    Tap to read
+    <span>I never stopped caring.</span>
+  </div>
+
+  <div class="unsent" onclick="toggleUnsent(this)">
+    Tap to read
+    <span>You still feel like home.</span>
+  </div>
+
+  <div class="unsent" onclick="toggleUnsent(this)">
+    Tap to read
+    <span>Some feelings don’t need answers.</span>
+  </div>
+</div>
+
+<!-- FINAL MESSAGE -->
+<div class="container d-flex justify-content-center mt-5 mb-5">
+  <div class="message-card text-center">
+
+    <h2>Just For You ❤️</h2>
+
+    <p>
+      I don’t know what tomorrow holds,<br>
+      but today… my heart still picks you.
+    </p>
+
+    <p class="soft">
+      Not promises.<br>
+      Not pressure.<br>
+      Just genuine feelings.
+    </p>
+
+    <button onclick="showMore()">One more thing 💕</button>
+
+    <div id="moreText">
+      Even on quiet days,<br>
+      you’re still my favorite thought 🌹
+    </div>
+
+  </div>
+</div>
+
+<!-- SECRET MESSAGE -->
+<div class="container text-center mb-5">
+  <h3 class="section-title">A Quiet Truth 🔐</h3>
+
+  <input id="secretInput" class="form-control w-50 mx-auto" placeholder="Type papa…">
+  <br>
+
+  <button class="btn btn-outline-light" onclick="unlockSecret()">
+    Unlock
+  </button>
+
+  <div id="secretMessage" class="mt-3">
+    Some people stay, even when they walk away 🤍
+  </div>
+</div>
+
+<!-- NAME HEART CHANGE -->
+<div class="container text-center mb-5">
+  <input id="nameInput" class="form-control w-50 mx-auto" placeholder="Type her name…">
+  <p id="nameHeart" style="font-size:40px;">🤍</p>
+</div>
+
+<!-- END NOTE -->
+<div class="container text-center mb-4">
+  <p class="text-red">
+    This page doesn’t expect anything.<br>
+    It just stays… quietly. 💕 MAMA 💋
+  </p>
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="./music/Vaseegara.mp3" type="audio/mpeg">
+</audio>
+
+<!-- JS -->
+<script src="script.js"></script>
+<div id="imageViewer">
+ 
+</body>
+</html>
